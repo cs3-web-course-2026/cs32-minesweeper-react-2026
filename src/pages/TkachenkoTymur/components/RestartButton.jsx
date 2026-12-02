@@ -7,9 +7,8 @@ function RestartButton({ onRestart }) {
       type="button"
       className={styles.button}
       onClick={onRestart}
-      aria-label="Рестарт гри"
     >
-      Restart
+      Рестарт гри
     </button>
   );
 }

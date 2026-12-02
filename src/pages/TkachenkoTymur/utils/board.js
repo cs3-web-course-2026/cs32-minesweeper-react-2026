@@ -5,6 +5,15 @@ import {
   MAX_COUNTER_VALUE,
 } from '../constants/game';
 
+const LCG_MULTIPLIER = 1664525;
+const LCG_INCREMENT = 1013904223;
+export const SEED_MODULUS = 4294967296;
+
+
+function getNextSeed(seed) {
+  return (seed * LCG_MULTIPLIER + LCG_INCREMENT) % SEED_MODULUS;
+}
+
 
 export function isInBounds(row, col, rows, cols) {
   return row >= 0 && row < rows && col >= 0 && col < cols;
@@ -58,22 +67,35 @@ export function countAdjacentMines(board) {
 }
 
 
-export function placeMines(board, mineCount, safeRow, safeCol) {
+export function placeMines(board, mineCount, safeRow, safeCol, seed = 1) {
   const rows = board.length;
   const cols = rows > 0 ? board[0].length : 0;
   const nextBoard = cloneBoard(board);
-  const maxMines = Math.min(mineCount, rows * cols - 1);
-  let placedMines = 0;
+  const candidates = [];
 
-  while (placedMines < maxMines) {
-    const randomRow = Math.floor(Math.random() * rows);
-    const randomCol = Math.floor(Math.random() * cols);
-    const isSafeCell = randomRow === safeRow && randomCol === safeCol;
-
-    if (!isSafeCell && nextBoard[randomRow][randomCol].content !== CELL_CONTENT.MINE) {
-      nextBoard[randomRow][randomCol].content = CELL_CONTENT.MINE;
-      placedMines += 1;
+  for (let row = 0; row < rows; row += 1) {
+    for (let col = 0; col < cols; col += 1) {
+      if (row !== safeRow || col !== safeCol) {
+        candidates.push([row, col]);
+      }
     }
+  }
+
+  let currentSeed = Math.abs(Math.floor(seed)) % SEED_MODULUS;
+
+  for (let index = candidates.length - 1; index > 0; index -= 1) {
+    currentSeed = getNextSeed(currentSeed);
+    const swapIndex = Math.floor((currentSeed / SEED_MODULUS) * (index + 1));
+    const temporaryCell = candidates[index];
+    candidates[index] = candidates[swapIndex];
+    candidates[swapIndex] = temporaryCell;
+  }
+
+  const maxMines = Math.min(mineCount, candidates.length);
+
+  for (let index = 0; index < maxMines; index += 1) {
+    const [mineRow, mineCol] = candidates[index];
+    nextBoard[mineRow][mineCol].content = CELL_CONTENT.MINE;
   }
 
   return countAdjacentMines(nextBoard);

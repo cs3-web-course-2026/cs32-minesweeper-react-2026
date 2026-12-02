@@ -7,6 +7,7 @@ import {
   GAME_STATUS,
 } from '../constants/game';
 import {
+  SEED_MODULUS,
   checkWinCondition,
   countFlags,
   createBoard,
@@ -38,7 +39,7 @@ function gameReducer(state, action) {
         return state;
       }
 
-      const { row, col } = action.payload;
+      const { row, col, seed } = action.payload;
       const targetCell = state.board[row]?.[col];
 
       if (
@@ -51,7 +52,7 @@ function gameReducer(state, action) {
 
       const preparedBoard =
         state.gameStatus === GAME_STATUS.IDLE
-          ? placeMines(state.board, state.config.mineCount, row, col)
+          ? placeMines(state.board, state.config.mineCount, row, col, seed)
           : state.board;
 
       const { board: nextBoard, hitMine } = revealCell(preparedBoard, row, col);
@@ -100,7 +101,12 @@ export function useGameState() {
   const [state, dispatch] = useReducer(gameReducer, undefined, createInitialState);
 
   const handleRevealCell = useCallback((row, col) => {
-    dispatch({ type: GAME_ACTIONS.REVEAL_CELL, payload: { row, col } });
+    const seed = Math.floor(Math.random() * SEED_MODULUS);
+
+    dispatch({
+      type: GAME_ACTIONS.REVEAL_CELL,
+      payload: { row, col, seed },
+    });
   }, []);
 
   const handleToggleFlag = useCallback((row, col) => {
