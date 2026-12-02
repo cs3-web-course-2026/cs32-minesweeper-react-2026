@@ -1,6 +1,7 @@
 import { useReducer, useCallback } from 'react';
 
 import {
+  CELL_STATE,
   DEFAULT_CONFIG,
   GAME_ACTIONS,
   GAME_STATUS,
@@ -38,6 +39,16 @@ function gameReducer(state, action) {
       }
 
       const { row, col } = action.payload;
+      const targetCell = state.board[row]?.[col];
+
+      if (
+        !targetCell ||
+        targetCell.state === CELL_STATE.OPEN ||
+        targetCell.state === CELL_STATE.FLAGGED
+      ) {
+        return state;
+      }
+
       const preparedBoard =
         state.gameStatus === GAME_STATUS.IDLE
           ? placeMines(state.board, state.config.mineCount, row, col)

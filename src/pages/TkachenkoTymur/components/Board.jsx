@@ -8,7 +8,7 @@ function Board({ board, cols, gameStatus, onReveal, onFlag }) {
     <div
       className={styles.board}
       style={{ '--board-cols': cols }}
-      role="grid"
+      role="group"
       aria-label="Ігрове поле Сапера"
     >
       {board.map((boardRow, row) =>
