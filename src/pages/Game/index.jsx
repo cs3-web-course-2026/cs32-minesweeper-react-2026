@@ -230,7 +230,17 @@ function Game() {
       link: 'reva-denys',
       status: 'Complete',
       difficulty: 'Beginner'
-    }
+    },
+    {
+      id: 21,
+      title: 'Minesweeper React (10×10)',
+      description:
+        'реакт версія сапера 10 на 10 з 15 мінами із безпечним першим кліком, флуд філл, таймер, лічильник прапорів, підтримка клави',
+      author: 'Tkachenko Tymur',
+      link: 'tkachenko-tymur',
+      difficulty: 'Intermediate',
+      status: 'Complete',
+    },
   ];
 
   return (

@@ -1,0 +1,11 @@
+.display {
+  background-color: #1f1f1f;
+  color: #ff6b6b;
+  font-family: monospace;
+  font-size: 1.25rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 6px;
+  min-width: 45px;
+  text-align: center;
+}
