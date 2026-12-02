@@ -232,6 +232,16 @@ function Game() {
       difficulty: 'Beginner'
     },
     {
+      id: 19,
+      title: 'React Minesweeper',
+      description:
+        'Minesweeper на React: компонентна архітектура, useReducer, CSS Modules, режим прапорця та таймер.',
+      author: 'Trudova Daria',
+      link: 'trudova-daria',
+      difficulty: 'Intermediate',
+      status: 'Complete',
+    },
+    {
       id: 21,
       title: 'Minesweeper React (10×10)',
       description:
