@@ -230,7 +230,17 @@ function Game() {
       link: 'reva-denys',
       status: 'Complete',
       difficulty: 'Beginner'
-    }
+    },
+    {
+      id: 19,
+      title: 'React Minesweeper',
+      description:
+        'Minesweeper на React: компонентна архітектура, useReducer, CSS Modules, режим прапорця та таймер.',
+      author: 'Trudova Daria',
+      link: 'trudova-daria',
+      difficulty: 'Intermediate',
+      status: 'Complete',
+    },
   ];
 
   return (

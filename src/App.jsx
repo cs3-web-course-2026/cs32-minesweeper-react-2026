@@ -4,6 +4,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Game from './pages/Game';
 import MockGame from './pages/MockGame';
+import TrudovaDaria from './pages/TrudovaDaria';
 import ChernousValerii from './pages/ChernousValerii';
 import KarpovaBohdana from './pages/KarpovaBohdana';
 import UskovaOlexandra from './pages/UskovaOlexandra';
@@ -28,6 +29,7 @@ function App() {
         <Route path="about" element={<About />} />
         <Route path="game" element={<Game />} />
         <Route path="mock-game" element={<MockGame />} />
+        <Route path="trudova-daria" element={<TrudovaDaria />} />
         <Route path="chernous-valerii" element={<ChernousValerii />} />
         <Route path="karpova-bohdana" element={<KarpovaBohdana />} />
         <Route path="uskova-olexandra" element={<UskovaOlexandra />} />
