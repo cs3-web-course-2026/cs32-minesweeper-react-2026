@@ -241,6 +241,16 @@ function Game() {
       difficulty: 'Intermediate',
       status: 'Complete',
     },
+    {
+      id: 21,
+      title: 'Класичний Сапер (Minesweeper)',
+      description:
+        'React-версія гри Сапер з полем 9×9, 10 мінами, таймером, прапорцями, автоматичним відкриттям порожніх клітинок та перевіркою перемоги й поразки.',
+      author: 'Nikolchenko Maria',
+      link: 'nikolchenko-maria',
+      difficulty: 'Intermediate',
+      status: 'Complete',
+    },
   ];
 
   return (
