@@ -1,0 +1,18 @@
+.status {
+    margin-bottom: 0.65rem;
+    padding: 0.35rem 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-align: center;
+    border: 1px solid #808080;
+}
+
+.win {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.lose {
+    background-color: #f8d7da;
+    color: #721c24;
+}

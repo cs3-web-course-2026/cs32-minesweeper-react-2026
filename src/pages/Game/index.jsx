@@ -152,7 +152,7 @@ function Game() {
       link: 'khomiakov-oleksii',
       difficulty: 'Beginner',
       status: 'Complete',
-   },
+    },
     {
       id: 11,
       title: 'Класичний Сапер',
@@ -239,6 +239,16 @@ function Game() {
       author: 'Trudova Daria',
       link: 'trudova-daria',
       difficulty: 'Intermediate',
+      status: 'Complete',
+    },
+    {
+      id: 21,
+      title: 'Класичний Сапер Windows 95/98',
+      description:
+        'React-версія класичного Сапера у ретро-стилі Windows 95/98 з рекурсивним відкриттям порожніх клітинок (flood-fill), лічильником прапорців, таймером та підтримкою доступності.',
+      author: 'Kushnarov Mykhailo',
+      link: 'kushnarov-mykhailo',
+      difficulty: 'Beginner',
       status: 'Complete',
     },
   ];
