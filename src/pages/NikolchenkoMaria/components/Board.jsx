@@ -16,6 +16,10 @@ function Board({
   const pendingFocusRef = useRef(null);
 
   function handleOpen(row, col) {
+    if (disabled || board[row][col].state !== 'closed') {
+      return;
+    }
+
     pendingFocusRef.current = row * board[0].length + col;
     onOpen(row, col);
   }

@@ -106,13 +106,14 @@ function NikolchenkoMaria() {
     const hitMine = revealResult.hitMine;
 
     if (hitMine) {
+      setSeconds(Math.floor((Date.now() - startTimeRef.current) / 1000));
       setExplodedCell({ row, col });
       setStatus(GAME_STATUS.LOSE);
     } else if (checkWin(nextBoard)) {
-    nextBoard = flagAllMines(nextBoard);
-    setStatus(GAME_STATUS.WIN);
+      setSeconds(Math.floor((Date.now() - startTimeRef.current) / 1000));
+      nextBoard = flagAllMines(nextBoard);
+      setStatus(GAME_STATUS.WIN);
     }
-
     setBoard(nextBoard);
   }
 
