@@ -28,6 +28,9 @@
   background-color: #f5e6c8;
   cursor: default;
 }
+.open:focus-visible {
+  outline-color: #000;
+}
 
 .exploded {
   background-color: #b30000;
