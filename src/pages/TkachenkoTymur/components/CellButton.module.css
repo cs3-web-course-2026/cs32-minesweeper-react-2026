@@ -28,6 +28,7 @@
   background-color: #f5e6c8;
   cursor: default;
 }
+
 .open:focus-visible {
   outline-color: #000;
 }
