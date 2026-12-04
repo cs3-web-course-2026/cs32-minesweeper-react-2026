@@ -242,7 +242,7 @@ function Game() {
       status: 'Complete',
     },
     {
-      id: 22,
+      id: 21,
       title: 'Minesweeper React (10×10)',
       description:
         'реакт версія сапера 10 на 10 з 15 мінами із безпечним першим кліком, флуд філл, таймер, лічильник прапорів, підтримка клави',
@@ -252,7 +252,8 @@ function Game() {
       status: 'Complete',
     },
     {
-      id: 21,      title: 'Класичний Сапер Windows 95/98',
+      id: 22,
+      title: 'Класичний Сапер Windows 95/98',
       description:
         'React-версія класичного Сапера у ретро-стилі Windows 95/98 з рекурсивним відкриттям порожніх клітинок (flood-fill), лічильником прапорців, таймером та підтримкою доступності.',
       author: 'Kushnarov Mykhailo',
