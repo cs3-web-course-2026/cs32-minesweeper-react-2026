@@ -1,0 +1,23 @@
+.counter {
+    min-width: 3.6rem;
+    padding: 0.15rem 0.35rem;
+    background-color: #000;
+    color: #f00;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 1.65rem;
+    font-weight: 700;
+    line-height: 1.1;
+    text-align: center;
+    letter-spacing: 0.08em;
+    border-top: 1px solid #808080;
+    border-left: 1px solid #808080;
+    border-right: 1px solid #fff;
+    border-bottom: 1px solid #fff;
+    user-select: none;
+}
+
+@media (width <= 440px) {
+    .counter {
+        font-size: 1.35rem;
+    }
+}

@@ -152,7 +152,7 @@ function Game() {
       link: 'khomiakov-oleksii',
       difficulty: 'Beginner',
       status: 'Complete',
-   },
+    },
     {
       id: 11,
       title: 'Класичний Сапер',
@@ -242,13 +242,22 @@ function Game() {
       status: 'Complete',
     },
     {
-      id: 21,
+      id: 22,
       title: 'Minesweeper React (10×10)',
       description:
         'реакт версія сапера 10 на 10 з 15 мінами із безпечним першим кліком, флуд філл, таймер, лічильник прапорів, підтримка клави',
       author: 'Tkachenko Tymur',
       link: 'tkachenko-tymur',
       difficulty: 'Intermediate',
+      status: 'Complete',
+    },
+    {
+      id: 21,      title: 'Класичний Сапер Windows 95/98',
+      description:
+        'React-версія класичного Сапера у ретро-стилі Windows 95/98 з рекурсивним відкриттям порожніх клітинок (flood-fill), лічильником прапорців, таймером та підтримкою доступності.',
+      author: 'Kushnarov Mykhailo',
+      link: 'kushnarov-mykhailo',
+      difficulty: 'Beginner',
       status: 'Complete',
     },
   ];
