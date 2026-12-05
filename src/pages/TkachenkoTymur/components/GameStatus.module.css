@@ -1,0 +1,20 @@
+.status {
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.875rem;
+  margin: 0 0 12px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background-color: #f1f2f6;
+  color: #222;
+}
+
+.win {
+  background-color: #187a42;
+  color: #fff;
+}
+
+.lose {
+  background-color: #b30000;
+  color: #fff;
+}

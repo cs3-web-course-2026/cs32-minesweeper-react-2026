@@ -1,0 +1,133 @@
+.cell {
+  width: var(--cell-size, 32px);
+  height: var(--cell-size, 32px);
+  background-color: #5c5c5c;
+  border: none;
+  border-radius: 3px;
+  font-weight: 800;
+  font-size: var(--cell-font-size, 1rem);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  position: relative;
+}
+
+.cell:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+.cell:hover:not(.open) {
+  background-color: #d96b00;
+}
+
+.open {
+  background-color: #f5e6c8;
+  cursor: default;
+}
+
+.open:focus-visible {
+  outline-color: #000;
+}
+
+.exploded {
+  background-color: #b30000;
+}
+
+.exploded:focus-visible {
+  outline-color: #fff;
+}
+
+.flag::before {
+  content: "";
+  position: absolute;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 9px solid #ff2e2e;
+  top: 6px;
+  left: 11px;
+  z-index: 2;
+}
+
+.flag::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 14px;
+  background-color: #f3f4f5;
+  top: 6px;
+  left: 9px;
+}
+
+.falseFlag {
+  background-image:
+    linear-gradient(
+      45deg,
+      transparent 45%,
+      rgb(0 0 0 / 75%) 45%,
+      rgb(0 0 0 / 75%) 55%,
+      transparent 55%
+    ),
+    linear-gradient(
+      -45deg,
+      transparent 45%,
+      rgb(0 0 0 / 75%) 45%,
+      rgb(0 0 0 / 75%) 55%,
+      transparent 55%
+    );
+}
+
+.mine::before {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background-color: #1f1f1f;
+  border-radius: 50%;
+}
+
+.mine::after {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background-color: #fff;
+  border-radius: 50%;
+  top: 9px;
+  left: 10px;
+}
+
+.num1 {
+  color: #04c;
+}
+
+.num2 {
+  color: #062;
+}
+
+.num3 {
+  color: #b30000;
+}
+
+.num4 {
+  color: #3d1466;
+}
+
+.num5 {
+  color: #7a2900;
+}
+
+.num6 {
+  color: #005757;
+}
+
+.num7 {
+  color: #111;
+}
+
+.num8 {
+  color: #333;
+}
