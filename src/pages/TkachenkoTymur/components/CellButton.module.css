@@ -33,6 +33,10 @@
   outline-color: #000;
 }
 
+.exploded:focus-visible {
+  outline-color: #fff;
+}
+
 .exploded {
   background-color: #b30000;
 }
