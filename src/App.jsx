@@ -13,7 +13,7 @@ import LinkovOleksandr from './pages/LinkovOleksandr';
 import OstapenkoRodion from './pages/OstapenkoRodion';
 import KovtunOleksandra from './pages/KovtunOleksandra';
 import MoshnenkoBohdanGame from './pages/MoshnenkoBohdan';
-import PogoreletsElizaveta from './pages/PogoreletsElizaveta'
+import PogoreletsElizaveta from './pages/PogoreletsElizaveta';
 import SurmachVolodymyr from './pages/SurmachVolodymyr';
 import VasylievaDaria from './pages/VasylievaDaria';
 import KoptiaievaKateryna from './pages/KoptiaievaKateryna';
@@ -21,6 +21,7 @@ import SokyrkoAlbina from './pages/SokyrkoAlbina';
 import ProkopenkoYevgeniy from './pages/ProkopenkoYevgeniy';
 import RevaDenys from './pages/RevaDenys';
 import KushnarovMykhailo from './pages/KushnarovMykhailo';
+import SmolikovaDaria from './pages/SmolikovaDaria';
 
 function App() {
   return (
@@ -47,6 +48,7 @@ function App() {
         <Route path="prokopenko-yevgeniy" element={<ProkopenkoYevgeniy />} />
         <Route path="reva-denys" element={<RevaDenys />} />
         <Route path="kushnarov-mykhailo" element={<KushnarovMykhailo />} />
+        <Route path="smolikova-daria" element={<SmolikovaDaria />} />
       </Route>
     </Routes>
   );
