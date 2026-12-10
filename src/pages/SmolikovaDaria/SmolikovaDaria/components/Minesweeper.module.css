@@ -1,0 +1,117 @@
+.gameContainer {
+  background-color: #c0c6ca;
+  border: 3px solid;
+  border-color: #ffffff #7b8084 #7b8084 #ffffff;
+  padding: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  display: inline-block;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.gameHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #c0c6ca;
+  border: 2px solid;
+  border-color: #7b8084 #ffffff #ffffff #7b8084;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.statusBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.label {
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #333;
+  margin-bottom: 2px;
+}
+
+.counter {
+  background-color: #000;
+  color: #ff0000;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border: 1px solid #7b8084;
+  letter-spacing: 2px;
+}
+
+.resetButton {
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  background-color: #c0c6ca;
+  border: 2px solid;
+  border-color: #ffffff #7b8084 #7b8084 #ffffff;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  outline: none;
+}
+
+.resetButton:active {
+  border-color: #7b8084 #ffffff #ffffff #7b8084;
+}
+
+.gameBoard {
+  display: grid;
+  grid-template-columns: repeat(var(--board-cols, 10), 30px);
+  grid-template-rows: repeat(var(--board-rows, 10), 30px);
+  gap: 0;
+  border: 3px solid;
+  border-color: #7b8084 #ffffff #ffffff #7b8084;
+  background-color: #7b8084;
+}
+
+.cell {
+  width: 30px;
+  height: 30px;
+  background-color: #c0c6ca;
+  border: 2px solid;
+  border-color: #ffffff #7b8084 #7b8084 #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.revealed {
+  background-color: #d1d5d8;
+  border: 1px solid #999;
+  cursor: default;
+}
+
+.mineExploded {
+  background-color: #ff4d4d;
+}
+
+.num1 { color: #0000ff; }
+.num2 { color: #008000; }
+.num3 { color: #ff0000; }
+.num4 { color: #000080; }
+.num5 { color: #800000; }
+.num6 { color: #008080; }
+.num7 { color: #000000; }
+.num8 { color: #808080; }
+
+.gameStatus {
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  color: #222;
+  min-height: 18px;
+}
