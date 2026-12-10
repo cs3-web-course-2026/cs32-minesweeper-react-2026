@@ -251,6 +251,16 @@ function Game() {
       difficulty: 'Beginner',
       status: 'Complete',
     },
+    {
+      id: 22,
+      title: 'Класичний Сапер (React)',
+      description:
+        'React-версія Сапера з компонентною архітектурою, CSS Modules, безпечним першим кліком, рекурсивним відкриттям клітинок, прапорцями та таймером.',
+      author: 'Smolikova Daria',
+      link: 'smolikova-daria',
+      difficulty: 'Beginner',
+      status: 'Complete',
+    },
   ];
 
   return (
