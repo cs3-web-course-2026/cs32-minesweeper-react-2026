@@ -1,0 +1,108 @@
+.cell {
+    box-sizing: border-box;
+    width: var(--cell-size, 2.15rem);
+    height: var(--cell-size, 2.15rem);
+    margin: 0;
+    padding: 0;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c0c0c0;
+    font-family: Tahoma, Verdana, sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 0;
+    box-shadow: none;
+    border-top: 3px solid #fff;
+    border-left: 3px solid #fff;
+    border-right: 3px solid #808080;
+    border-bottom: 3px solid #808080;
+}
+
+.cell:focus-visible {
+    outline: 2px solid #000080;
+    outline-offset: -2px;
+    z-index: 1;
+}
+
+.cell:hover:not(.open, .mine, .exploded, .wrongFlag) {
+    background-color: #c9c9c9;
+}
+
+.cell:active:not(.open, .mine, .exploded, .wrongFlag) {
+    border-top: 2px solid #808080;
+    border-left: 2px solid #808080;
+    border-right: 1px solid #fff;
+    border-bottom: 1px solid #fff;
+}
+
+.open {
+    background-color: #bdbdbd;
+    border: 1px solid #808080;
+    cursor: default;
+}
+
+.flagged {
+    color: #b30000;
+}
+
+.wrongFlag {
+    background-color: #f4c2c2;
+    border: 1px solid #808080;
+    color: #600;
+    cursor: default;
+}
+
+.mine {
+    background-color: #bdbdbd;
+    border: 1px solid #808080;
+    cursor: default;
+}
+
+.exploded {
+    background-color: #f00;
+    border: 1px solid #808080;
+    color: #000;
+    cursor: default;
+}
+
+.n1 {
+    color: #000080;
+}
+
+.n2 {
+    color: #005200;
+}
+
+.n3 {
+    color: #a80000;
+}
+
+.n4 {
+    color: #006;
+}
+
+.n5 {
+    color: #600;
+}
+
+.n6 {
+    color: #005757;
+}
+
+.n7 {
+    color: #000;
+}
+
+.n8 {
+    color: #333;
+}
+
+@media (width <= 440px) {
+    .cell {
+        font-size: 1rem;
+    }
+}
