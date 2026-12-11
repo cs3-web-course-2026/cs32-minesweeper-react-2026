@@ -251,6 +251,16 @@ function Game() {
       difficulty: 'Beginner',
       status: 'Complete',
     },
+    {
+      id:22,
+      title: 'Сапер — Іщук Дмитро',
+      description:
+        'Класичний Сапер: поле 10×10, 15 мін, таймер, прапорці та автоматичне відкриття порожніх клітинок.',
+      author: 'Dmytro Ishchuk',
+      link: 'ishchuk-dmytro',
+      difficulty: 'Intermediate',
+      status: 'Complete',
+    },
   ];
 
   return (
