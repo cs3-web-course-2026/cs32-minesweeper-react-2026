@@ -1,0 +1,39 @@
+.page {
+  --cell-size: 32px;
+  --cell-font-size: 1rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 12px;
+}
+
+.gameWrapper {
+  background-color: #c55c00;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 40%);
+  display: inline-block;
+}
+
+.gameHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #040404;
+}
+
+@media (width <= 400px) {
+  .page {
+    --cell-size: 25px;
+    --cell-font-size: 0.8125rem;
+  }
+
+  .gameWrapper {
+    padding: 10px;
+  }
+}

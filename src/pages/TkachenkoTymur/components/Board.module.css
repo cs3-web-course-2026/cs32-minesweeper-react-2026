@@ -1,0 +1,9 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(var(--board-cols, 10), var(--cell-size, 32px));
+  gap: 2px;
+  background-color: #959595;
+  padding: 4px;
+  border-radius: 6px;
+  user-select: none;
+}
