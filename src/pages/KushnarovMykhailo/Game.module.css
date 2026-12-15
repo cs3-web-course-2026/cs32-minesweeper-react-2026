@@ -1,0 +1,92 @@
+.container {
+    --cell-size: 2.15rem;
+
+    min-height: calc(100vh - 4rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    background-color: #008080;
+    background-image: radial-gradient(circle at center, #009494 0%, #005959 100%);
+    font-family: Tahoma, Verdana, sans-serif;
+    color: #000;
+}
+
+.window {
+    background-color: #c0c0c0;
+    border-top: 3px solid #fff;
+    border-left: 3px solid #fff;
+    border-right: 3px solid #808080;
+    border-bottom: 3px solid #808080;
+    box-shadow: 4px 4px 12px rgb(0 0 0 / 35%);
+    padding: 3px;
+}
+
+.titleBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3px 6px;
+    background: linear-gradient(90deg, #000080, #1084d0);
+    color: #fff;
+    user-select: none;
+}
+
+.titleText {
+    margin: 0;
+    color: #fff;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+}
+
+.titleControls {
+    display: flex;
+    gap: 2px;
+}
+
+.titleBtn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 16px;
+    height: 14px;
+    background-color: #c0c0c0;
+    color: #000;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border-top: 1px solid #fff;
+    border-left: 1px solid #fff;
+    border-right: 1px solid #000;
+    border-bottom: 1px solid #000;
+}
+
+.body {
+    padding: 0.65rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.45rem 0.55rem;
+    margin-bottom: 0.65rem;
+    border-top: 3px solid #808080;
+    border-left: 3px solid #808080;
+    border-right: 3px solid #fff;
+    border-bottom: 3px solid #fff;
+}
+
+@media (width <= 440px) {
+    .container {
+        --cell-size: 1.65rem;
+
+        padding: 0.5rem;
+    }
+
+    .body {
+        padding: 0.45rem;
+    }
+}
