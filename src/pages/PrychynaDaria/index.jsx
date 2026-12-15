@@ -54,10 +54,14 @@ function initializeBoard() {
   return board;
 }
 
-export default function PrychynaDashaGame() {
+export default function PrychynaDariaGame() {
   const [board, setBoard] = useState(initializeBoard);
   const [status, setStatus] = useState('playing');
   const [timer, setTimer] = useState(0);
+  const [resetKey, setResetKey] = useState(0);
+
+  const flagsUsed = board.flat().filter((cell) => cell.isFlagged).length;
+  const remainingMines = MINES_COUNT - flagsUsed;
 
   const handleCellClick = (r, c) => {
     if (status !== 'playing' || board[r][c].isRevealed || board[r][c].isFlagged) return;
@@ -120,14 +124,23 @@ export default function PrychynaDashaGame() {
     setBoard(initializeBoard());
     setStatus('playing');
     setTimer(0);
+    setResetKey((prev) => prev + 1);
   };
 
   return (
     <div className={styles.container}>
       <h2>Minesweeper — Prychyna Daria (CS-32)</h2>
       <div className={styles.header}>
+        <div className={styles.mineCounter} aria-label="Remaining mines">
+          Mines: {remainingMines}
+        </div>
         <GameStatus status={status} />
-        <Timer seconds={timer} setSeconds={setTimer} isActive={status === 'playing'} />
+        <Timer
+          key={resetKey}
+          seconds={timer}
+          setSeconds={setTimer}
+          isActive={status === 'playing'}
+        />
         <RestartButton onRestart={handleRestart} />
       </div>
       <Board
