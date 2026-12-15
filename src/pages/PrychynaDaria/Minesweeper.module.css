@@ -12,3 +12,7 @@
   align-items: center;
   margin-bottom: 10px;
 }
+
+.mineCounter {
+  font-weight: bold;
+}
