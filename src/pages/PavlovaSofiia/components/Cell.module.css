@@ -1,17 +1,13 @@
 .cell {
   width: 25px;
   height: 25px;
-
   display: flex;
   justify-content: center;
   align-items: center;
-
   border: 1px solid gray;
   border-radius: 4px;
-
   cursor: pointer;
   user-select: none;
-
   font-size: 14px;
 }
 
