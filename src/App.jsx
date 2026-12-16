@@ -22,6 +22,7 @@ import ProkopenkoYevgeniy from './pages/ProkopenkoYevgeniy';
 import RevaDenys from './pages/RevaDenys';
 import KushnarovMykhailo from './pages/KushnarovMykhailo';
 import IshchukDmytro from './pages/IshchukDmytro';
+import KupinNikita from './pages/KupinNikita';
 
 function App() {
   return (
@@ -49,6 +50,7 @@ function App() {
         <Route path="reva-denys" element={<RevaDenys />} />
         <Route path="kushnarov-mykhailo" element={<KushnarovMykhailo />} />
         <Route path="ishchuk-dmytro" element={<IshchukDmytro />} />
+        <Route path="kupin-nikita" element={<KupinNikita />} />
       </Route>
     </Routes>
   );

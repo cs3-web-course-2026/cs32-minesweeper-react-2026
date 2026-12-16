@@ -261,6 +261,15 @@ function Game() {
       difficulty: 'Intermediate',
       status: 'Complete',
     },
+    {
+  id: 23,
+  title: 'Minesweeper React',
+  description: 'React-версія Сапера з таймером, прапорцями, автоматичним відкриттям порожніх клітинок та визначенням перемоги й поразки.',
+  author: 'Kupin Nikita',
+  link: 'kupin-nikita',
+  difficulty: 'Intermediate',
+  status: 'Complete',
+  },
   ];
 
   return (
