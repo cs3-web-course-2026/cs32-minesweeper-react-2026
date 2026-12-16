@@ -72,7 +72,7 @@ function fillNumbers(board) {
 }
 
 export default function PavlovaSofiia() {
-  const [board, setBoard] = useState([]);
+  const [board, setBoard] = useState(() => fillNumbers(createBoard()));
   const [gameStatus, setGameStatus] = useState(GAME_STATUS.PROCESS);
   const [time, setTime] = useState(0);
   const [started, setStarted] = useState(false);
@@ -85,10 +85,6 @@ export default function PavlovaSofiia() {
     setTime(0);
     setGameStatus(GAME_STATUS.PROCESS);
   };
-
-  useEffect(() => {
-    initGame();
-  }, []);
 
   useEffect(() => {
     if (!started) return;
