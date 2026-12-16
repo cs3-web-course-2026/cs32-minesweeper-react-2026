@@ -273,7 +273,7 @@ function Game() {
       description:
         'Classic Minesweeper game built with React, modular components, and state management.',
       author: 'Sofiia Pavlova',
-      link: 'sofiia-pavlova',
+      link: 'pavlova-sofiia',
       difficulty: 'Intermediate',
       status: 'Complete',
     },
