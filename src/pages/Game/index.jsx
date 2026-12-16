@@ -115,6 +115,8 @@ function Game() {
       link: 'pavlova-sofiia',
       difficulty: 'Beginner',
       status: 'Planning',
+    },
+    {
       id: 7,
       title: 'React Minesweeper 90-s style',
       description:
