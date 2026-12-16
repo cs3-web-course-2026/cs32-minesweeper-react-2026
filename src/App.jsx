@@ -1,4 +1,3 @@
-
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
@@ -13,9 +12,8 @@ import KhomiakovOleksii from './pages/KhomiakovOleksii';
 import LinkovOleksandr from './pages/LinkovOleksandr';
 import OstapenkoRodion from './pages/OstapenkoRodion';
 import KovtunOleksandra from './pages/KovtunOleksandra';
-import KupinNikita from './pages/KupinNikita';
 import MoshnenkoBohdanGame from './pages/MoshnenkoBohdan';
-import PogoreletsElizaveta from './pages/PogoreletsElizaveta';
+import PogoreletsElizaveta from './pages/PogoreletsElizaveta'
 import SurmachVolodymyr from './pages/SurmachVolodymyr';
 import VasylievaDaria from './pages/VasylievaDaria';
 import KoptiaievaKateryna from './pages/KoptiaievaKateryna';
@@ -24,6 +22,7 @@ import ProkopenkoYevgeniy from './pages/ProkopenkoYevgeniy';
 import RevaDenys from './pages/RevaDenys';
 import KushnarovMykhailo from './pages/KushnarovMykhailo';
 import IshchukDmytro from './pages/IshchukDmytro';
+import KupinNikita from './pages/KupinNikita';
 
 function App() {
   return (
@@ -41,7 +40,6 @@ function App() {
         <Route path="linkov-oleksandr" element={<LinkovOleksandr />} />
         <Route path="ostapenko-rodion" element={<OstapenkoRodion />} />
         <Route path="kovtun-oleksandra" element={<KovtunOleksandra />} />
-        <Route path="kupin-nikita" element={<KupinNikita />} />
         <Route path="moshnenko-bohdan" element={<MoshnenkoBohdanGame />} />
         <Route path="pogorelets-elizaveta" element={<PogoreletsElizaveta />} />
         <Route path="surmach-volodymyr" element={<SurmachVolodymyr />} />
@@ -52,6 +50,7 @@ function App() {
         <Route path="reva-denys" element={<RevaDenys />} />
         <Route path="kushnarov-mykhailo" element={<KushnarovMykhailo />} />
         <Route path="ishchuk-dmytro" element={<IshchukDmytro />} />
+        <Route path="kupin-nikita" element={<KupinNikita />} />
       </Route>
     </Routes>
   );

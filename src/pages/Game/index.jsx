@@ -1,4 +1,3 @@
-
 import { Link } from 'react-router-dom';
 
 import styles from './Game.module.css';
@@ -51,6 +50,7 @@ const CARD_STATUS_CLASS = {
 };
 
 function Game() {
+  // Add your implementations here by editing this array
   const implementations = [
     {
       id: 1,
@@ -110,8 +110,7 @@ function Game() {
     {
       id: 7,
       title: 'React Minesweeper 90-s style',
-      description:
-        'Рефакторинг класичного Сапера з використанням React-компонентів, управління станом та CSS Modules.',
+      description: 'Рефакторинг класичного Сапера з використанням React-компонентів, управління станом та CSS Modules.',
       author: 'Linkov Oleksandr',
       link: 'linkov-oleksandr',
       difficulty: 'Beginner',
@@ -120,8 +119,7 @@ function Game() {
     {
       id: 8,
       title: 'Minesweeper React',
-      description:
-        'React-версія Сапера з компонентизацією, таймером, лічильником прапорців, підтриманням доступності (ARIA) та клавіатурними скороченнями (клавіша F).',
+      description: 'React-версія Сапера з компонентизацією, таймером, лічильником прапорців, підтриманням доступності (ARIA) та клавіатурними скороченнями (клавіша F).',
       author: 'Kovtun Oleksandra',
       link: 'kovtun-oleksandra',
       difficulty: 'Intermediate',
@@ -130,21 +128,10 @@ function Game() {
     {
       id: 9,
       title: 'SUPER MEGA Minesweeper',
-      description:
-        'React-версія Сапера з таймером, лічильником прапорців та крутою назвою.',
+      description: 'React-версія Сапера з таймером, лічильником прапорців та крутою назвою.',
       author: 'Ostapenko Rodion',
       link: 'ostapenko-rodion',
       difficulty: 'Beginner',
-      status: 'Complete',
-    },
-    {
-      id: 23,
-      title: 'Minesweeper React',
-      description:
-        'React-версія Сапера з компонентною архітектурою, таймером, прапорцями та перевіркою перемоги й поразки.',
-      author: 'Kupin Nikita',
-      link: 'kupin-nikita',
-      difficulty: 'Intermediate',
       status: 'Complete',
     },
     {
@@ -160,8 +147,7 @@ function Game() {
     {
       id: 10,
       title: 'Minesweeper by Oleksii Khomiakov',
-      description:
-        'A React implementation with component architecture, modular CSS, and state management.',
+      description: 'A React implementation with component architecture, modular CSS, and state management.',
       author: 'Oleksii Khomiakov',
       link: 'khomiakov-oleksii',
       difficulty: 'Beginner',
@@ -180,8 +166,7 @@ function Game() {
     {
       id: 12,
       title: 'Classic Minesweeper',
-      description:
-        'Classic 10x10 Minesweeper with 15 mines, safe first move, flags and timer.',
+      description: 'Classic 10x10 Minesweeper with 15 mines, safe first move, flags and timer.',
       author: 'Surmach Volodymyr',
       link: 'surmach-volodymyr',
       difficulty: 'Beginner',
@@ -190,8 +175,7 @@ function Game() {
     {
       id: 13,
       title: '🌸 Pinky Minesweeper 🌸',
-      description:
-        'Adaptive React-version of the Minesweeper game with a timer, mine counter, flags, and using CSS Modules.',
+      description: 'Adaptive React-version of the Minesweeper game with a timer, mine counter, flags, and using CSS Modules.',
       author: 'Uskova Olexandra',
       link: 'uskova-olexandra',
       difficulty: 'Intermediate',
@@ -245,7 +229,7 @@ function Game() {
       author: 'Reva Denys',
       link: 'reva-denys',
       status: 'Complete',
-      difficulty: 'Beginner',
+      difficulty: 'Beginner'
     },
     {
       id: 19,
@@ -268,7 +252,7 @@ function Game() {
       status: 'Complete',
     },
     {
-      id: 22,
+      id:22,
       title: 'Сапер — Іщук Дмитро',
       description:
         'Класичний Сапер: поле 10×10, 15 мін, таймер, прапорці та автоматичне відкриття порожніх клітинок.',
@@ -277,6 +261,15 @@ function Game() {
       difficulty: 'Intermediate',
       status: 'Complete',
     },
+    {
+  id: 23,
+  title: 'Minesweeper React',
+  description: 'React-версія Сапера з таймером, прапорцями, автоматичним відкриттям порожніх клітинок та визначенням перемоги й поразки.',
+  author: 'Kupin Nikita',
+  link: 'kupin-nikita',
+  difficulty: 'Intermediate',
+  status: 'Complete',
+  },
   ];
 
   return (
