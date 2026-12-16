@@ -108,15 +108,6 @@ function Game() {
       link: 'chernous-valerii',
     },
     {
-      id: 23,
-      title: 'Minesweeper',
-      description: 'React implementation of Minesweeper game',
-      author: 'Pavlova Sofiia',
-      link: 'pavlova-sofiia',
-      difficulty: 'Beginner',
-      status: 'Planning',
-    },
-    {
       id: 7,
       title: 'React Minesweeper 90-s style',
       description:
@@ -273,6 +264,16 @@ function Game() {
         'Класичний Сапер: поле 10×10, 15 мін, таймер, прапорці та автоматичне відкриття порожніх клітинок.',
       author: 'Dmytro Ishchuk',
       link: 'ishchuk-dmytro',
+      difficulty: 'Intermediate',
+      status: 'Complete',
+    },
+    {
+      id: 23,
+      title: 'Minesweeper Game',
+      description:
+        'Classic Minesweeper game built with React, modular components, and state management.',
+      author: 'Sofiia Pavlova',
+      link: 'sofiia-pavlova',
       difficulty: 'Intermediate',
       status: 'Complete',
     },
