@@ -8,80 +8,30 @@ import { GAME_STATUS } from './constants';
 import styles from './Game.module.css';
 import {
   COLS,
-  checkWinCondition,
-  getNeighbors,
   ROWS,
+  checkWinCondition,
+  createBoard,
+  fillNumbers,
+  generateMinePositions,
   revealCell,
 } from './utils';
 
 const MINES = 10;
 
-function createBoard() {
-  const board = [];
-
-  for (let r = 0; r < ROWS; r++) {
-    const row = [];
-
-    for (let c = 0; c < COLS; c++) {
-      row.push({
-        type: 'empty',
-        neighborMines: 0,
-        state: 'closed',
-        exploded: false,
-      });
-    }
-
-    board.push(row);
-  }
-
-  let minesPlaced = 0;
-
-  while (minesPlaced < MINES) {
-    const row = Math.floor(Math.random() * ROWS);
-    const col = Math.floor(Math.random() * COLS);
-
-    if (board[row][col].type !== 'mine') {
-      board[row][col].type = 'mine';
-      minesPlaced++;
-    }
-  }
-
-  return board;
-}
-
-function fillNumbers(board) {
-  const newBoard = structuredClone(board);
-
-  for (let r = 0; r < ROWS; r++) {
-    for (let c = 0; c < COLS; c++) {
-      if (newBoard[r][c].type === 'mine') continue;
-
-      let count = 0;
-
-      getNeighbors(r, c).forEach(({ row, col }) => {
-        if (newBoard[row][col].type === 'mine') {
-          count++;
-        }
-      });
-
-      newBoard[r][c].neighborMines = count;
-    }
-  }
-
-  return newBoard;
+function buildNewBoard() {
+  const minePositions = generateMinePositions(MINES, ROWS, COLS);
+  return fillNumbers(createBoard(minePositions, ROWS, COLS));
 }
 
 export default function PavlovaSofiia() {
-  const [board, setBoard] = useState(() => fillNumbers(createBoard()));
+  const [board, setBoard] = useState(() => buildNewBoard());
   const [gameStatus, setGameStatus] = useState(GAME_STATUS.PROCESS);
   const [time, setTime] = useState(0);
   const [started, setStarted] = useState(false);
 
   const initGame = () => {
-    const generatedBoard = fillNumbers(createBoard());
-
     setStarted(false);
-    setBoard(generatedBoard);
+    setBoard(buildNewBoard());
     setTime(0);
     setGameStatus(GAME_STATUS.PROCESS);
   };
