@@ -1,6 +1,5 @@
 export const GAME_STATUS = Object.freeze({
-  IDLE: 'idle',
-  PLAYING: 'playing',
+  PROCESS: 'process',
   WIN: 'win',
   LOSE: 'lose',
 });

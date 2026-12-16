@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import Board from './components/Board';
 import Header from './components/Header';
 import GameStatus from './components/GameStatus';
+import { GAME_STATUS } from './constants';
 
 import styles from './Game.module.css';
 import {
@@ -72,9 +73,18 @@ function fillNumbers(board) {
 
 export default function PavlovaSofiia() {
   const [board, setBoard] = useState([]);
-  const [gameStatus, setGameStatus] = useState('process');
+  const [gameStatus, setGameStatus] = useState(GAME_STATUS.PROCESS);
   const [time, setTime] = useState(0);
   const [started, setStarted] = useState(false);
+
+  const initGame = () => {
+    const generatedBoard = fillNumbers(createBoard());
+
+    setStarted(false);
+    setBoard(generatedBoard);
+    setTime(0);
+    setGameStatus(GAME_STATUS.PROCESS);
+  };
 
   useEffect(() => {
     initGame();
@@ -82,7 +92,7 @@ export default function PavlovaSofiia() {
 
   useEffect(() => {
     if (!started) return;
-    if (gameStatus !== 'process') return;
+    if (gameStatus !== GAME_STATUS.PROCESS) return;
 
     const timer = setInterval(() => {
       setTime((prev) => prev + 1);
@@ -91,17 +101,8 @@ export default function PavlovaSofiia() {
     return () => clearInterval(timer);
   }, [started, gameStatus]);
 
-  const initGame = () => {
-    const generatedBoard = fillNumbers(createBoard());
-
-    setStarted(false);
-    setBoard(generatedBoard);
-    setTime(0);
-    setGameStatus('process');
-  };
-
   const openCell = (row, col) => {
-    if (gameStatus !== 'process') return;
+    if (gameStatus !== GAME_STATUS.PROCESS) return;
 
     if (!started) {
       setStarted(true);
@@ -116,27 +117,27 @@ export default function PavlovaSofiia() {
       cell.state = 'opened';
       cell.exploded = true;
 
-      boardCopy.forEach((row) =>
-        row.forEach((cell) => {
-          if (cell.type === 'mine') {
-            cell.state = 'opened';
+      boardCopy.forEach((boardRow) =>
+        boardRow.forEach((boardCell) => {
+          if (boardCell.type === 'mine') {
+            boardCell.state = 'opened';
           }
         }),
       );
 
       setBoard(boardCopy);
-      setGameStatus('lose');
+      setGameStatus(GAME_STATUS.LOSE);
       return;
     }
 
     const revealedBoard = revealCell(boardCopy, row, col);
 
     setBoard(revealedBoard);
-    if (checkWinCondition(revealedBoard)) setGameStatus('win');
+    if (checkWinCondition(revealedBoard)) setGameStatus(GAME_STATUS.WIN);
   };
 
   const toggleFlag = (row, col) => {
-    if (gameStatus !== 'process') return;
+    if (gameStatus !== GAME_STATUS.PROCESS) return;
 
     const boardCopy = structuredClone(board);
     const cell = boardCopy[row][col];
