@@ -1,0 +1,12 @@
+.board {
+    --rows: 9;
+    --cols: 9;
+
+    display: grid;
+    grid-template-columns: repeat(var(--cols), var(--cell-size, 2.15rem));
+    grid-template-rows: repeat(var(--rows), var(--cell-size, 2.15rem));
+    border-top: 3px solid #808080;
+    border-left: 3px solid #808080;
+    border-right: 3px solid #fff;
+    border-bottom: 3px solid #fff;
+}

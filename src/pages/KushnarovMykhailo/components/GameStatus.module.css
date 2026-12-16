@@ -1,0 +1,21 @@
+.banner {
+    margin-bottom: 0.65rem;
+    padding: 0.4rem 0.6rem;
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+    border-top: 2px solid #808080;
+    border-left: 2px solid #808080;
+    border-right: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+}
+
+.win {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.lose {
+    background-color: #f8d7da;
+    color: #721c24;
+}
