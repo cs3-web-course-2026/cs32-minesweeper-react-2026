@@ -5,9 +5,14 @@ import Header from './components/Header';
 import GameStatus from './components/GameStatus';
 
 import styles from './Game.module.css';
+import {
+  COLS,
+  checkWinCondition,
+  getNeighbors,
+  ROWS,
+  revealCell,
+} from './utils';
 
-const ROWS = 8;
-const COLS = 8;
 const MINES = 10;
 
 function createBoard() {
@@ -41,25 +46,6 @@ function createBoard() {
   }
 
   return board;
-}
-
-function getNeighbors(row, col) {
-  const neighbors = [];
-
-  for (let dr = -1; dr <= 1; dr++) {
-    for (let dc = -1; dc <= 1; dc++) {
-      if (dr === 0 && dc === 0) continue;
-
-      const nr = row + dr;
-      const nc = col + dc;
-
-      if (nr >= 0 && nr < ROWS && nc >= 0 && nc < COLS) {
-        neighbors.push({ row: nr, col: nc });
-      }
-    }
-  }
-
-  return neighbors;
 }
 
 function fillNumbers(board) {
@@ -114,36 +100,6 @@ export default function PavlovaSofiia() {
     setGameStatus('process');
   };
 
-  const revealCell = (row, col, boardCopy) => {
-    const cell = boardCopy[row][col];
-
-    if (cell.state !== 'closed') return;
-
-    cell.state = 'opened';
-
-    if (cell.neighborMines === 0) {
-      getNeighbors(row, col).forEach(({ row, col }) => {
-        revealCell(row, col, boardCopy);
-      });
-    }
-  };
-
-  const checkWin = (boardCopy) => {
-    let closedSafeCells = 0;
-
-    boardCopy.forEach((row) => {
-      row.forEach((cell) => {
-        if (cell.type !== 'mine' && cell.state !== 'opened') {
-          closedSafeCells++;
-        }
-      });
-    });
-
-    if (closedSafeCells === 0) {
-      setGameStatus('win');
-    }
-  };
-
   const openCell = (row, col) => {
     if (gameStatus !== 'process') return;
 
@@ -173,10 +129,10 @@ export default function PavlovaSofiia() {
       return;
     }
 
-    revealCell(row, col, boardCopy);
+    const revealedBoard = revealCell(boardCopy, row, col);
 
-    setBoard(boardCopy);
-    checkWin(boardCopy);
+    setBoard(revealedBoard);
+    if (checkWinCondition(revealedBoard)) setGameStatus('win');
   };
 
   const toggleFlag = (row, col) => {
