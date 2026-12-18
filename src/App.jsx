@@ -8,6 +8,7 @@ import TrudovaDaria from './pages/TrudovaDaria';
 import ChernousValerii from './pages/ChernousValerii';
 import KarpovaBohdana from './pages/KarpovaBohdana';
 import PavlovaSofiia from './pages/PavlovaSofiia';
+import NikolchenkoMaria from './pages/NikolchenkoMaria';
 import UskovaOlexandra from './pages/UskovaOlexandra';
 import KhomiakovOleksii from './pages/KhomiakovOleksii';
 import LinkovOleksandr from './pages/LinkovOleksandr';
@@ -36,6 +37,7 @@ function App() {
         <Route path="chernous-valerii" element={<ChernousValerii />} />
         <Route path="karpova-bohdana" element={<KarpovaBohdana />} />
         <Route path="pavlova-sofiia" element={<PavlovaSofiia />} />
+        <Route path="nikolchenko-maria" element={<NikolchenkoMaria />} />
         <Route path="uskova-olexandra" element={<UskovaOlexandra />} />
         <Route path="khomiakov-oleksii" element={<KhomiakovOleksii />} />
         <Route path="linkov-oleksandr" element={<LinkovOleksandr />} />
