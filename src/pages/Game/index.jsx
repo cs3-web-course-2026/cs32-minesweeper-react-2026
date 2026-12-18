@@ -271,6 +271,15 @@ function Game() {
       difficulty: 'Intermediate',
       status: 'Complete',
     },
+    {
+      id: 24,
+      title: 'Minesweeper',
+      description: 'Класична гра «Сапер» на React із вибором рівня складності, таймером та лічильником мін.',
+      author: 'Sofiia Pavlova',
+      link: 'pavlova-sofiia',
+      difficulty: 'Intermediate',
+      status: 'Complete',
+    },
   ];
 
   return (
