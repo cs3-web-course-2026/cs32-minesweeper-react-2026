@@ -242,14 +242,24 @@ function Game() {
       status: 'Complete',
     },
     {
-      id: 21,
-      title: 'Класичний Сапер Windows 95/98',
+      id: 23,
+      title: 'Класичний Сапер (Minesweeper)',
       description:
-        'React-версія класичного Сапера у ретро-стилі Windows 95/98 з рекурсивним відкриттям порожніх клітинок (flood-fill), лічильником прапорців, таймером та підтримкою доступності.',
-      author: 'Kushnarov Mykhailo',
-      link: 'kushnarov-mykhailo',
-      difficulty: 'Beginner',
+        'React-версія гри Сапер з полем 9×9, 10 мінами, таймером, прапорцями, автоматичним відкриттям порожніх клітинок та перевіркою перемоги й поразки.',
+      author: 'Nikolchenko Maria',
+      link: 'nikolchenko-maria',
+      difficulty: 'Intermediate',
       status: 'Complete',
+      },
+      {
+        id: 21,
+        title: 'Класичний Сапер Windows 95/98',
+        description:
+          'React-версія класичного Сапера у ретро-стилі Windows 95/98 з рекурсивним відкриттям порожніх клітинок (flood-fill), лічильником прапорців, таймером та підтримкою доступності.',
+        author: 'Kushnarov Mykhailo',
+        link: 'kushnarov-mykhailo',
+        difficulty: 'Beginner',
+        status: 'Complete',
     },
     {
       id:22,
@@ -262,13 +272,13 @@ function Game() {
       status: 'Complete',
     },
     {
-      id: 23,
+      id: 24,
       title: 'Minesweeper',
-      author: 'Pavlova Sofiia',
-      description: 'React implementation of Minesweeper game',
+      description: 'Класична гра «Сапер» на React із вибором рівня складності, таймером та лічильником мін.',
+      author: 'Sofiia Pavlova',
       link: 'pavlova-sofiia',
-      difficulty: 'Beginner',
-      status: 'Planning',
+      difficulty: 'Intermediate',
+      status: 'Complete',
     },
   ];
 
